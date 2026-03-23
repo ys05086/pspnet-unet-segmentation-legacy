@@ -37,9 +37,9 @@ restore_lr = 0.001
 restore_iter = 15000
 
 # ----------- model save options ----- #
-model_load_path = 'D:/DL/voc_seg/model/Unet/'
+model_load_path = ''
 
-model_save_path = 'D:/DL/voc_seg/model/PTPSPNet/'
+model_save_path = ''
 model_save_path = ftn.save_path_new(model_save_path, overwrite_num = overwrite_num, overwrite = overwrite)
 
 log_save_path = model_save_path + 'log/'
@@ -81,11 +81,11 @@ sys.stderr = Tee(sys.stderr, log_file)
 
 
 # ------------ labels and data path --- #
-train_label = 'D:/DL/voc_seg/data/ImageSets/Segmentation/train_aug.txt'
-test_label = 'D:/DL/voc_seg/data/ImageSets/Segmentation/val.txt'
+train_label = ''
+test_label = ''
 
-data_path = 'D:/DL/voc_seg/data/JPEGImages/'
-gt_path = 'D:/DL/voc_seg/data/SegmentationClassAug/'
+data_path = ''
+gt_path = ''
 
 # ------------ load data ------------- #
 # train labels loading
